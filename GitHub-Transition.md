@@ -119,7 +119,7 @@ After the release of v8 we will set up a new translation process, probably built
 The [Odoo Apps](https://www.odoo.com/apps) library (formerly OpenERP Apps) will evolve soon and add support for git branches in addition to existing bzr branches.
 
 # Help / FAQ
-The former OpenERP Help contents has already been migrated to the new [Odoo Help](https://help.odoo.com) platform, based on the [website_forum](https://www.odoo.com/page/community-builder) Odoo App. Everything has been preserved as much as possible (questions, answers, comments, profiles, karmas, badges, etc.)
+The former OpenERP Help contents has already been migrated to the new [Odoo Help](https://help.odoo.com) platform, based on the [``website_forum``](https://www.odoo.com/page/community-builder) Odoo App. Everything has been preserved as much as possible (questions, answers, comments, profiles, karmas, badges, etc.)
 
 # Mailing Lists
 As GitHub has no mailing-lists, we will gradually phase out the Launchpad lists and move them to Odoo discussion groups on [odoo.com](https://www.odoo.com/page/odoo-community) (implemented by the ``website_mail_group`` Odoo module). This will be announced in each mailing-list before shutting them down.

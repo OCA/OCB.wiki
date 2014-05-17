@@ -132,7 +132,7 @@ The [technical memento](https://www.odoo.com/files/memento/OpenERP_Technical_Mem
 # Functional Documentation
 The functional documentation for v8 is being rewritten/updated and will be published in the form of cookbook recipes on the new [Odoo Help](https://help.odoo.com) platform, as FAQ entries. Selected FAQ entries will be structured with a Table of Contents, and will be editable by everyone according to their karma.
 
-The previous versions of the functional documentation archives will be preserved at their old locations.
+The functional documentation archives (older versions) will be preserved as long as possible at their old locations.
 
 These new FAQ entries will probably be automatically translated in several languages (TBD).
 

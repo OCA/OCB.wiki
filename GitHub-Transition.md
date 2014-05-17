@@ -16,8 +16,10 @@
 | [Tech/Comm Doc](#technical--community-documentation)             | <pre>In Progress</pre>      | Will move to [Odoo wiki](https://github.com/odoo/odoo/wiki) or .rst/.md files on GitHub. Tech memento as well.   |
 | [Functional Doc](#functional-documentation)            | <pre>In Progress</pre>      | Will be updated for v8 and posted in the form of editable FAQ entries (cookbook style) on [Help](http://help.odoo.com) | 
 
-> Note: this list will be updated as we progress, some details/plans might still change.
-
+> Note 1: This list will be updated as we progress, some plans will still change.
+  
+  
+> Note 2: LP BluePrints are not mentioned here because they were never officially used. Using the GitHub wiki or posting Issues with a special label would be possible alternatives for projects moving to GitHub.
 
 # Source Code
 Main change is done. The 3 repositories (addons, server, web) on LP were converted and merged into a new single repository on GitHub, history preserved: [odoo/odoo](https://github.com/odoo/odoo). The size of the repo shrank to 400MB after dropping invalid sections of the history tree (wrong merges of big binary files, etc.).
@@ -134,4 +136,5 @@ The move to GitHub had been proposed several times in the past by the community,
 * Git is a clear winner in the VCS war, regardless of its good and bad sides. This means that newcomers are more likely to be familiar with git and GitHub than with anything else (such as mercurial), and using Launchpad/Bazaar would make the learning curve much steeper for them. Old-timers will have no choice but to become familiar with git for other projects, so it is a good investment in any case.
 
 It is not a small change and certainly comes with challenges and sweat, but we think it is worth it.
-We will do everything possible to make sure no data or work is lost in the process.
+We will try to preserve as much as possible (data and work) in the transition process.
+

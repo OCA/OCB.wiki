@@ -88,7 +88,7 @@ The work-in-progress is at [runbot.odoo.com/runbot](https://runbot.odoo.com/runb
 [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to build against the latest version from the GitHub repository instead of the current bzr branches.
 
 # Bug Reports
-All existing bug reports will stay on Launchpad for reference, and will not be duplicated on GitHub, to keep clear namespaces.
+All existing bug reports will stay on Launchpad for reference, and will not be duplicated on GitHub, to keep separate namespaces.
 The option to report new bugs on the official projects on LP will be closed soon, and new issues will have to be reported on GitHub, via [odoo/issues](https://github.com/odoo/odoo/issues).
 
 The community documentation will be updated soon to explain the new process, including milestones, labels, etc.

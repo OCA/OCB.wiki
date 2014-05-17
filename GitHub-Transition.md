@@ -93,6 +93,8 @@ The option to report new bugs on the official projects on LP will be closed soon
 
 The community documentation will be updated soon to explain the new process, including milestones, labels, etc.
 
+After "closing" the bug tracker on LP projects, it will still be possible to search through the old bug reports via google or via the [umbrella "project group"](https://bugs.launchpad.net/openobject). Direct links to bug reports will still work as well.
+
 > Note: existing references to LP bugs are preserved in the git repository, as part of the commit messages.  
 > References to GitHub issues in new commits should use the GitHub style by mentioning the issue number: ``Issue #14``.
 

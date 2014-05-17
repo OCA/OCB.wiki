@@ -81,7 +81,7 @@ The current [OpenERP runbot](http://runbot.openerp.com) is being revamped to sup
 The internal Odoo branches (bugfixes and new features) will be created in the new [odoo-dev](https://github.com/odoo-dev/odoo) repository and will be automatically discovered by the new runbot.  
 It will also still support partner/community branches.
 
-The work-in-progress is at [runbot.odoo.com/runbot](https://runbot.odoo.com/runbot), and he source code can be found [here](https://code.launchpad.net/~openerp-dev/openobject-addons/trunk-runbot-al).
+The work-in-progress is at [runbot.odoo.com/runbot](https://runbot.odoo.com/runbot), and the source code can be found [here](https://code.launchpad.net/~openerp-dev/openobject-addons/trunk-runbot-al).
 
 # Bug Reports
 All existing bug reports will stay on Launchpad for reference, and will not be duplicated on GitHub, to keep clear namespaces.
@@ -96,9 +96,11 @@ The community documentation will be updated soon to explain the new process, inc
 # Merge Proposals
 Similarly to bug reports, existing LP Merge Proposals will stay on LP and should not be automatically transferred to GitHub. This will keep them next to the bugs they reference. Whenever such a MP is merged it will be forwarded to GitHub using [this script](https://github.com/odoo/odoo/blob/master/README.md#migration-from-bazaar).
 
-New contributions should come in the form of GitHub pull requests, which will automatically open new issues in the Odoo bugtracker. Have a look at the GitHub documentation for more info, and please pay attention to the target branch selection.
+Internal Odoo branches (bugfixes and new features from Odoo R&D) will be created in the new [odoo-dev](https://github.com/odoo-dev/odoo) repository and merged using Pull Requests.
 
-> **Important**: as in LP, there is normally no need to create multiple Pull Requests (7.0 + master/8.0) when fixing an issue on 7.0, as all 7.0 bugfixes are automatically forwarded to master. 
+New contributions should come in the form of GitHub pull requests, which will automatically open new issues in the Odoo bugtracker. Have a look at the [GitHub documentation](https://help.github.com/articles/using-pull-requests) for more info. Please be extra careful with the target branch selection (as in LP, it will default to trunk/master).
+
+> **Important**: there is no need to create multiple Pull Requests (7.0 + master/8.0) when fixing an issue on 7.0, as all 7.0 bugfixes are automatically forwarded to master (this was the case in LP too!)
 
 
 # Translations

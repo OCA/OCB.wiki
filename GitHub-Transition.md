@@ -5,7 +5,7 @@
 |  ____________________ | Status           | Summary                                                       |
 |  -------------------- | ---------------  |  -------------------------------------------------------------|
 | [Source Code](#source-code)           |  <pre>In Progress</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk to 400MB. Some commits still need to be replayed.    |
-| [Code Namespace](#code-namespace)    |  <pre>Q2 2014</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility |
+| [Code Namespace](#code-namespace)    |  <pre>Q2 2014</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |
 | [Runbot](#runbot) |  <pre>In Progress</pre>     | [New runbot](http://runbot.odoo.com/runbot) with GitHub integration will be ready soon.        |
 | [Bug Reports](#bug-reports)   |  <pre>In Progress</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues|
 | [Merge Proposals](#merge-proposals)           |  <pre>In Progress</pre>     | LP MPs will stay on LP. New ones = Pull Requests on GitHub.          |

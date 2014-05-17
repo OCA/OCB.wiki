@@ -1,4 +1,4 @@
-> **IMPORTANT**: The transition does not happen all at once, and we will try to preserve as much as possible in the process. Existing bugs, branches, merge proposals, etc. will stay available for the foreseeable future.  
+> **IMPORTANT**: Don't panic! The transition does not happen all at once, and we will try to preserve as much as possible in the process. Existing bugs, branches, merge proposals, etc. will stay available for the foreseeable future.  
 > => **Please read on...**
 
 # Transition Status

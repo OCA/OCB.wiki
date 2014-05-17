@@ -27,8 +27,7 @@ Main change is done. The 3 repositories (addons, server, web) on LP were convert
 
 > WARNING: Some work is still being done in the old bzr branches on LP, but everything will be replayed automatically on the GitHub repo in the coming days, using [this script](https://github.com/odoo/odoo/blob/master/README.md#migration-from-bazaar).
 > One reason for this activity is the fact that the [new runbot](#runbot) is not available yet.  
-> **The bzr branches can be seen as staging branches that will be merged into GitHub very soon.**
-
+> **These bzr branches can be seen as staging branches that will be merged into GitHub very soon.** They will remain available for a while (partly for the [Translations](#translations)), but they will not have the latest bugfixes and changes.
 
 ## Layout
       Old Layout                    New Layout

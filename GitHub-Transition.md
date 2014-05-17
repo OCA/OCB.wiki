@@ -7,6 +7,7 @@
 | [Source Code](#source-code)           |  <pre>In Progress</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk to 400MB. Some commits still need to be replayed.    |
 | [Code Namespace](#code-namespace)    |  <pre>Q2 2014</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |
 | [Runbot](#runbot) |  <pre>In Progress</pre>     | [New runbot](http://runbot.odoo.com/runbot) with GitHub integration will be ready soon.        |
+| [Nightly](#nightly)            | <pre>In Progress</pre>      | [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to use the GitHub repositories | 
 | [Bug Reports](#bug-reports)   |  <pre>In Progress</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues|
 | [Merge Proposals](#merge-proposals)           |  <pre>In Progress</pre>     | LP MPs will stay on LP. New ones = Pull Requests on GitHub.          |
 | [Translations](#translations)          |  <pre>Q3 2014</pre>         | Translations managed on LP until v8 release. [Transifex](https://www.transifex.com/) tooling to develop.     |
@@ -83,6 +84,9 @@ It will also still support partner/community branches.
 
 The work-in-progress is at [runbot.odoo.com/runbot](https://runbot.odoo.com/runbot), and the source code can be found [here](https://code.launchpad.net/~openerp-dev/openobject-addons/trunk-runbot-al).
 
+# Nightly
+[Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to build against the latest version from the GitHub repository instead of the current bzr branches.
+
 # Bug Reports
 All existing bug reports will stay on Launchpad for reference, and will not be duplicated on GitHub, to keep clear namespaces.
 The option to report new bugs on the official projects on LP will be closed soon, and new issues will have to be reported on GitHub, via odoo/issue.
@@ -139,4 +143,3 @@ The move to GitHub had been proposed several times in the past by the community,
 
 It is not a small change and certainly comes with challenges and sweat, but we think it is worth it.
 We will try to preserve as much as possible (data and work) in the transition process.
-

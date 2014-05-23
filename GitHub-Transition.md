@@ -4,7 +4,7 @@
 # Transition Status
 |  ____________________ | Status           | Summary                                                       |
 |  -------------------- | ---------------  |  -------------------------------------------------------------|
-| [Source Code](#source-code)           |  <pre>In Progress</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk to 400MB. Some commits still need to be replayed.    |
+| [Source Code](#source-code)           |  <pre>In Progress</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk to 400MB. Some commits still need to be replayed. 7.0 abd older branches might stay on LP, and only be mirrored in GitHub (to be discussed) |
 | [Code Namespace](#code-namespace)    |  <pre>Q2 2014</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |
 | [Runbot](#runbot) |  <pre>In Progress</pre>     | [New runbot](http://runbot.odoo.com/runbot) with GitHub integration will be ready soon.        |
 | [Nightly](#nightly)            | <pre>In Progress</pre>      | [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to use the GitHub repositories | 
@@ -49,6 +49,7 @@ The branches of the main series are all present in the new repo under their usua
 
 The commit messages of all revisions converted from bzr have been updated to include the **Launchpad bug URLs** (when present) as well as the **bzr rev-id**. Here is [an example](https://github.com/odoo/odoo/commit/8f43b7).
 
+**To be discussed**: the authoritative branch for series 8.0 and later will definitely be on GitHub, but it is not 100% sure yet it will be the same for 7.0 and earlier. It could make sense to keep the official 7.0 branch on Launchpad, as this was currently the reference for all users. It will be a problem for bug reports and pull requests on GitHub that target 7.0 though, so it is not an ideal solution, and will require some amount of synchronization in any case.
 
 ## Migrating existing checkouts
 The first step is to checkout the new odoo repo:
@@ -57,9 +58,9 @@ The first step is to checkout the new odoo repo:
 
 > This fetches ~400MB and takes ~5 minutes with a 30 mbps bandwidth, YMMV.
 
-Then if you actually want the 7.0 branch you would simply checkout 7.0 in your working tree:
+Then if you actually want the `master` branch you would simply checkout `master` in your working tree:
 
-     git checkout 7.0
+     git checkout master
 
 Assuming this will be a read-only repository, you can then use ``git pull`` to fetch the latest revisions from upstream (`origin`) and to update your working tree at the same time.
 
@@ -105,7 +106,7 @@ Internal Odoo branches (bugfixes and new features from Odoo R&D) will be created
 
 New contributions should come in the form of GitHub pull requests, which will automatically open new issues in the Odoo bugtracker. Have a look at the [GitHub documentation](https://help.github.com/articles/using-pull-requests) for more info. Please be extra careful with the target branch selection (as in LP, it will default to trunk/master).
 
-> **Important**: there is no need to create multiple Pull Requests (7.0 + master/8.0) when fixing an issue on 7.0, as all 7.0 bugfixes are automatically forwarded to master (this was the case in LP too!)
+> **Important**: there is no need to create multiple Pull Requests (7.0 + master/8.0) when fixing an issue on 7.0, as all 7.0 bugfixes are automatically forwarded to master (this was the case in Launchpad too!)
 
 
 # Translations

@@ -4,3 +4,8 @@ Welcome to the Odoo wiki!
 * [[Developer Tutorial]]
 * [[Developer Reference]]
 * [[GitHub Transition]] summary page.
+
+Useful filters
+* [Opened pull requests](https://github.com/odoo/odoo/search?q=type%3Apr&state=open&type=Issues)
+* [Non-qualified issues](https://github.com/odoo/odoo/search?q=no%3Alabel&state=open&type=Issues)
+* [Created pull requests](https://github.com/odoo/odoo/search?q=type%3Apr+created&ref=cmdform&state=open&type=Issues)

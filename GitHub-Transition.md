@@ -96,11 +96,11 @@ The [old Runbot](http://runbot.openerp.com) (v7) is still available for all Laun
 
 # Bug Reports
 All existing bug reports will stay on Launchpad for reference, and will not be duplicated on GitHub, to keep separate namespaces.
-The option to report new bugs on the official projects on LP will be closed soon, and new issues will have to be reported on GitHub, via [odoo/issues](https://github.com/odoo/odoo/issues).
+The option to report new bugs on the official projects on LP has been closed, and new issues will have to be reported on GitHub, via [odoo/issues](https://github.com/odoo/odoo/issues).
 
-The community documentation will be updated soon to explain the new process, including milestones, labels, etc.
+The community documentation will be updated soon to explain the new process, including the new labels.
 
-After "closing" the bug tracker on LP projects, it will still be possible to search through the old bug reports via google or via the [umbrella "project group"](https://bugs.launchpad.net/openobject). Direct links to bug reports will still work as well.
+It is still be possible to search through the old LP bug reports via google or via the [umbrella "project group"](https://bugs.launchpad.net/openobject). Direct links to bug reports will still work as well.
 
 > Note: existing references to LP bugs are preserved in the git repository, as part of the commit messages.  
 > References to GitHub issues in new commits should use the GitHub style by mentioning the issue number: ``Issue #14``.

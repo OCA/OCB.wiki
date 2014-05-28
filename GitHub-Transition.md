@@ -4,9 +4,9 @@
 # Transition Status
 |  ____________________ | Status           | Summary                                                       |
 |  -------------------- | ---------------  |  -------------------------------------------------------------|
-| [Source Code](#source-code)           |  <pre>In Progress</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk to 400MB. Some commits still need to be replayed. 7.0 abd older branches might stay on LP, and only be mirrored in GitHub (to be discussed) |
+| [Source Code](#source-code)           |  <pre>In Progress</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk to 400MB. Some commits still need to be replayed. 7.0 and older branches might stay on LP, and only be mirrored in GitHub (to be discussed at Open Days) |
 | [Code Namespace](#code-namespace)    |  <pre>Q2 2014</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |
-| [Runbot](#runbot) |  <pre>In Progress</pre>     | [New runbot](http://runbot.odoo.com/runbot) with GitHub integration will be ready soon.        |
+| [Runbot](#runbot) |  <pre>Done</pre>     | For 7.0+: [runbot v8](http://runbot.odoo.com/runbot) with GitHub integration (auto-build PRs, tags with results, etc.) <br/> For 6.1-: [runbot v7](http://runbot.openerp.com) with Launchpad integration|
 | [Nightly](#nightly)            | <pre>In Progress</pre>      | [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to use the GitHub repositories | 
 | [Bug Reports](#bug-reports)   |  <pre>In Progress</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues|
 | [Merge Proposals](#merge-proposals)           |  <pre>In Progress</pre>     | LP MPs will stay on LP. New ones = Pull Requests on GitHub.          |
@@ -78,11 +78,18 @@ To be in line with the product name, the namespace of the server will change to 
 The old namespace will still be available in v8 for backwards-compatibility.
 
 # Runbot
-The current [OpenERP runbot](http://runbot.openerp.com) is being revamped to support git and GitHub integration, with the same features and some new ones.  
-The internal Odoo branches (bugfixes and new features) will be created in the new [odoo-dev](https://github.com/odoo-dev/odoo) repository and will be automatically discovered by the new runbot.  
-It will also still support partner/community branches.
+A [new Runbot](http://runbot.odoo.com/runbot) engine (v8) has been developed with advanced GitHub integration, including:
+* Automatic build of all Pull Requests towards a repository
+* Automatic tags with build results on the GitHub Pull Requests (Success/Failure with link to details)
+* Display of Author + Commit Message
+* Extraction of build errors and warnings
+* Includes all the existing features: live branches, sticky branches, rebuilds, links to commits/PRs, etc.
 
-The work-in-progress is at [runbot.odoo.com/runbot](https://runbot.odoo.com/runbot), and the source code can be found [here](https://code.launchpad.net/~openerp-dev/openobject-addons/trunk-runbot-al).
+More features are still being added, and the UI is a work-in-progress.  
+Support for external repositories (for community projects) will be added as well, but all Odoo PRs are already supported.  
+The source code for the new runbot is available [here](https://github.com/odoo/odoo-extra). 
+
+The [old Runbot](http://runbot.openerp.com) (v7) is still available for all Launchpad-based branches.
 
 # Nightly
 [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to build against the latest version from the GitHub repository instead of the current bzr branches.

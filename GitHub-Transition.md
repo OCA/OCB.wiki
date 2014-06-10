@@ -71,7 +71,7 @@ The next step is to modify your server startup script and your configuration to 
 ## Some references
 * For a quick git primer for bzr users, have a look [here](https://github.com/odoo/odoo/blob/master/doc/git.rst).
 * After reading it, you may want to keep this [git interactive cheat sheet](http://ndpsoftware.com/git-cheatsheet.html) handy.
-* If you want to setup a multi-remote repo so you can merge code between your own repos and the odoo one, have a look at [GitHub doc](https://help.github.com/articles/fork-a-repo) and the [setup script for OpenERP SA employees](https://github.com/odoo/odoo/blob/master/checkout.sh).
+* If you want to setup a multi-remote repo so you can merge code between your own repos and the odoo one, have a look at [GitHub doc](https://help.github.com/articles/fork-a-repo) and the [setup script for OpenERP SA employees](https://raw.githubusercontent.com/odoo/odoo/master/odoo.py).
 
 
 # Code Namespace

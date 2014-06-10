@@ -2,7 +2,9 @@
 > => **Please read on...**
 
 # Transition Status
-|  ____________________ | Status           | Summary                                                       |
+Please click on each topic to see more details.  
+
+|  Topic                | Status           | Summary                                                       |
 |  -------------------- | ---------------  |  -------------------------------------------------------------|
 | [Source Code](#source-code)           |  <pre>In Progress</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk to 400MB. Some commits still need to be replayed. 7.0 and older branches might stay on LP, and only be mirrored in GitHub (to be discussed at Open Days) |
 | [Code Namespace](#code-namespace)    |  <pre>Q2 2014</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |

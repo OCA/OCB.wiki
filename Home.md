@@ -15,10 +15,14 @@ Useful pull request filters
 
 Useful non pull request issue filters
 
-- Unqualified bugs
-- Qualified
-- Closed bugs
-  - Regular
-  - Invalid 
-  - Wontfix
-  - Duplicate
+- Open issues
+  - Unqualified bugs
+  - Qualified
+     - need review
+     - confirmed
+     - whishlist
+- Closed issues
+  - confirmed
+  - invalid
+  - wontfix
+  - duplicate

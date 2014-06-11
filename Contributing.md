@@ -69,8 +69,7 @@ When forking odoo to submit a patch, always use the `github.com/odoo/odoo` repos
 Meaning of labels
 -----------------
 
-- **RD**: Internal pull request (by odoo SA RD team)
-- **WIP**: work in progress (mostly used for internal reviews)
+- **RD-WIP**: Internal pull request work in progress (by odoo SA RD team)
 - **confirmed**: issue was validated by qualification need
 - **blocked**: a fix is needed in the pull request before merging
 - **need review**: second level of review required
@@ -80,9 +79,7 @@ Meaning of labels
 Useful filters
 --------------
 
-- RD
-  - [to review](https://github.com/odoo/odoo/search?q=type%3Apr+label%3ARD+-label%3AWIP&ref=cmdform&state=open&type=Issues)
-  - [work in progress](https://github.com/odoo/odoo/search?q=type%3Apr+label%3ARD+label%3AWIP&state=open&type=Issues)
+- RD-WIP [to review](https://github.com/odoo/odoo/search?q=type%3Apr+label%3ARD-WIP&ref=cmdform&state=open&type=Issues)
 
 - [External](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARD+-label%3AOE&state=open&type=Issues)
   - [blocked](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARD+-label%3AOE+label%3Ablocked&state=open&type=Issues)

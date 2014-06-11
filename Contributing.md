@@ -69,10 +69,12 @@ When forking odoo to submit a patch, always use the `github.com/odoo/odoo` repos
 What labels ?
 -------------
 
-- rd: Internal pull request (by odoo SA RD team)
-- wip: 
-
-
+- RD: Internal pull request (by odoo SA RD team)
+- WIP: work in progress (mostly used for internal reviews)
+- confirmed: issue was validated by qualification need
+- blocked: a fix is needed in the pull request before merging
+- need review: second review required
+- wishlist: new feature
 
 Useful filters
 --------------

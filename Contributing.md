@@ -1,8 +1,6 @@
-Contributing to Odoo
-====================
-
 Reporting Issues
 ----------------
+
 If possible, always attach a pull request when creating an issue (GitHub will automatically create an issue when submitting the changes). The issues not linked to a pull request or an internal request on odoo.com will be handled with a lower priority.
 
 If later on you create a pull request solving an opened issue, do not forget to reference to it in your pull request (e.g.: "This patch fixes issue #42").
@@ -66,3 +64,31 @@ What is this odoo-dev repository? Should I use it?
 The `odoo-dev/odoo` repository is an internal repository used by the R&D of Odoo to keep the main repository clean. If you are coming from Launchpad, this is the equivalent of the `~openerp-dev` repository.
 
 When forking odoo to submit a patch, always use the `github.com/odoo/odoo` repository. Be also careful of the version you are branching as it will determine the history once the pull request will be realized (e.g.: `git checkout -b 7.0-my-branch odoo/7.0`).
+
+
+What labels ?
+-------------
+
+- rd: Internal pull request (by odoo SA RD team)
+- wip: 
+
+
+
+Useful filters
+--------------
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

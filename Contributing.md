@@ -33,14 +33,14 @@ Against which version should I submit a patch?
 ----------------------------------------------
 Periodically, we forward port the fixes realized in the latest stable version to master and intermediate saas repositories. This means that you should submit your pull request against the lowest supported version. If applying, you should always submit your code against `odoo/7.0`. The `saas-x` versions are intermediate versions between stable versions.
 
-![Submiting against the right version](/doc/_static/pull-request-version.png)
+![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
 
 However your change **must** be submitted against `odoo/master` if
 
 * it modifies the database structure (e.g.: adding a new field)
 * it adds a new feature
 
-Why was my fix labeled as blocked?
+Why was my fix labelled as blocked?
 ----------------------------------
 The label *blocked* is used when an action is required from the submitter. The typical reasons are:
 
@@ -87,13 +87,3 @@ Useful filters
 - [External](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARD+-label%3AOE&state=open&type=Issues)
   - [blocked](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARD+-label%3AOE+label%3Ablocked&state=open&type=Issues)
   - [to review](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARD+-label%3AOE+-label%3Ablocked&state=open&type=Issues)
-
-
-
-
-
-
-
-
-
-

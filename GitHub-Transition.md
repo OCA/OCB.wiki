@@ -97,6 +97,8 @@ The [old Runbot](http://runbot.openerp.com) (v7) is still available for all Laun
 # Nightly
 [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to build against the latest version from the GitHub repository instead of the current bzr branches.
 
+In the mean time the ``trunk`` builds are not published anymore, and it is as well because they would be terribly outdated anyway.
+
 # Bug Reports
 All existing bug reports will stay on Launchpad for reference, and will not be duplicated on GitHub, to keep separate namespaces.
 The option to report new bugs on the official projects on LP has been closed, and new issues will have to be reported on GitHub, via [odoo/issues](https://github.com/odoo/odoo/issues).

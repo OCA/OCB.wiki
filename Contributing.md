@@ -74,7 +74,7 @@ Meaning of labels
 - **confirmed**: issue was validated by qualification need
 - **blocked**: a fix is needed in the pull request before merging
 - **need review**: second review required
-- **wishlist**: new feature
+- **wishlist**: new feature, to discuss if will be integrated
 
 Useful filters
 --------------

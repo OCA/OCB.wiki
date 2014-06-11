@@ -5,7 +5,7 @@ Welcome to the Odoo technical wiki
 * [[Developer Reference]]
 * [[GitHub Transition]] summary page.
 
-Useful issur filters
+Useful issue filters
 
 - [Odoo Internal RD pull requests](https://github.com/odoo/odoo/search?q=type%3Apr+label%3ARDWIP&ref=cmdform&state=open&type=Issues) 
 - [External pull requests](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARDWIP+-label%3AOE&state=open&type=Issues)

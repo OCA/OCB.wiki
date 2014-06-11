@@ -6,11 +6,11 @@ Please click on each topic to see more details.
 
 |  Topic                | Status           | Summary                                                       |
 |  -------------------- | ---------------  |  -------------------------------------------------------------|
-| [Source Code](#source-code)           |  <pre>In Progress</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk to 400MB. Some commits still need to be replayed. 7.0 and older branches might stay on LP, and only be mirrored in GitHub (to be discussed at Open Days) |
-| [Code Namespace](#code-namespace)    |  <pre>Q2 2014</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |
+| [Source Code](#source-code)           |  <pre>Done</pre>     | All 3 bzr repos merged into 1 GitHub repo: [odoo](https://github.com/odoo/odoo), shrunk from 900MB to 400MB. <br/> 7.0 on LP might receive GitHub replays for a limited time. |
+| [Code Namespace](#code-namespace)    |  <pre>In Progress</pre>           | `import openerp` -> `import odoo` to be implemented with backwards-compatibility in v8 |
 | [Runbot](#runbot) |  <pre>Done</pre>     | For 7.0+: [runbot v8](http://runbot.odoo.com/runbot) with GitHub integration (auto-build PRs, tags with results, etc.) <br/> For 6.1-: [runbot v7](http://runbot.openerp.com) with Launchpad integration|
 | [Nightly](#nightly)            | <pre>In Progress</pre>      | [Nightly builds](http://nightly.odoo.com) and official installers will soon be updated to use the GitHub repositories | 
-| [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues|
+| [Bug Reports](#bug-reports)   |  <pre>Done</pre>     | LP bugs stay on LP, but no new ones. New bugs = GitHub issues.<br/>Search old LP bugs via google or [here](https://bugs.launchpad.net/openobject).|
 | [Merge Proposals](#merge-proposals)           |  <pre>In Progress</pre>     | LP MPs will stay on LP. New ones = Pull Requests on GitHub.          |
 | [Translations](#translations)          |  <pre>Q3 2014</pre>         | Translations managed on LP until v8 release. [Transifex](https://www.transifex.com/) tooling to develop.     |
 | [Apps](#apps)            | <pre>In Progress</pre>      | The Apps platform will soon be updated to add support for GitHub repositories (while preserving bzr compatibility). | 

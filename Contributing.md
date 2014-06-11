@@ -77,7 +77,7 @@ What labels ?
 Useful filters
 --------------
 
-
+(To review by R7D)[https://github.com/odoo/odoo/search?q=type%3Apr+label%3ARD+-label%3AWIP&ref=cmdform&state=open&type=Issues]
 
 
 

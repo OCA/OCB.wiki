@@ -69,7 +69,7 @@ When forking odoo to submit a patch, always use the `github.com/odoo/odoo` repos
 Meaning of labels
 -----------------
 
-- **RD-WIP**: Internal pull request work in progress (by odoo SA RD team)
+- **RDWIP**: Internal pull request work in progress (by odoo SA RD team)
 - **confirmed**: issue was validated by qualification need
 - **blocked**: a fix is needed in the pull request before merging
 - **need review**: second level of review required

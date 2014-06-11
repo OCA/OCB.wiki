@@ -73,8 +73,9 @@ Meaning of labels
 - **WIP**: work in progress (mostly used for internal reviews)
 - **confirmed**: issue was validated by qualification need
 - **blocked**: a fix is needed in the pull request before merging
-- **need review**: second review required
+- **need review**: second level of review required
 - **wishlist**: new feature, to discuss if will be integrated
+- **OE**: pull request created to solve an odoo enterprise ticked
 
 Useful filters
 --------------

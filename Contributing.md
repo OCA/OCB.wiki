@@ -77,11 +77,13 @@ What labels ?
 Useful filters
 --------------
 
-(To review by R7D)[https://github.com/odoo/odoo/search?q=type%3Apr+label%3ARD+-label%3AWIP&ref=cmdform&state=open&type=Issues]
+- RD
+  - [to review](https://github.com/odoo/odoo/search?q=type%3Apr+label%3ARD+-label%3AWIP&ref=cmdform&state=open&type=Issues)
+  - [work in progress](https://github.com/odoo/odoo/search?q=type%3Apr+label%3ARD+label%3AWIP&state=open&type=Issues)
 
-
-
-
+- [External](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARD+-label%3AOE&state=open&type=Issues)
+  - [blocked](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARD+-label%3AOE+label%3Ablocked&state=open&type=Issues)
+  - [to review](https://github.com/odoo/odoo/search?q=type%3Apr+-label%3ARD+-label%3AOE+-label%3Ablocked&state=open&type=Issues)
 
 
 

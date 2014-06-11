@@ -66,15 +66,15 @@ The `odoo-dev/odoo` repository is an internal repository used by the R&D of Odoo
 When forking odoo to submit a patch, always use the `github.com/odoo/odoo` repository. Be also careful of the version you are branching as it will determine the history once the pull request will be realized (e.g.: `git checkout -b 7.0-my-branch odoo/7.0`).
 
 
-What labels ?
--------------
+Meaning of labels
+-----------------
 
-- RD: Internal pull request (by odoo SA RD team)
-- WIP: work in progress (mostly used for internal reviews)
-- confirmed: issue was validated by qualification need
-- blocked: a fix is needed in the pull request before merging
-- need review: second review required
-- wishlist: new feature
+- **RD**: Internal pull request (by odoo SA RD team)
+- **WIP**: work in progress (mostly used for internal reviews)
+- **confirmed**: issue was validated by qualification need
+- **blocked**: a fix is needed in the pull request before merging
+- **need review**: second review required
+- **wishlist**: new feature
 
 Useful filters
 --------------

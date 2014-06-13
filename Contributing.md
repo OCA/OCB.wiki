@@ -42,7 +42,7 @@ Fixes made in supported versions (so **v7.0, saas-3, 4 and 5**) will be forward 
   * new features
 However your change **must** be submitted against  if
 * **`odoo/7.0`** (or saas versions 3 to 5 if not applying to 7.0)
-  * correction of bugs neither changing the API nor database
+  * correction of bugs neither changing the API nor database structure
 
 Why was my issue closed without merging?
 ----------------------------------------

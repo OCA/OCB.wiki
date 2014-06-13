@@ -59,7 +59,7 @@ Changes in stable series must respect these guidelines:
 * Non-stored function fields may be added if it is really necessary.
 XML files (views, menus, default data, etc.) should only be changed if inevitable. When changed, the change must not be mandatory, i.e. the Python code must not depend on the change.
 * It is fine if a bugfix requires an explicit update, as long as it is safe for users who are not aware of it and do not perform the update.
-* A bugfix must not required updating the source code of 2 different modules at the same time, (or server and addons at the same time). As of v7 the embedded 1-click update system may selectively update modules (including base) without re-downloading the source of all modules.
+* A bugfix must not require updating the source code of 2 different modules at the same time, (or server and addons at the same time). As of v7 the embedded 1-click update system may selectively update modules (including base) without re-downloading the source of all modules.
 * Critical security fixes must not depend on an explicit module update to take effect, they must work with a simple pull + restart
 
 Why was my issue closed without merging?

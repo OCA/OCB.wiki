@@ -31,23 +31,18 @@ For web or rendering issues, do not forget to specify the operating system and b
 
 Against which version should I submit a patch?
 ----------------------------------------------
-Periodically, we forward port the fixes realized in the latest stable version to master and intermediate saas repositories. This means that you should submit your pull request against the lowest supported version. If applying, you should always submit your code against `odoo/7.0`. The `saas-x` versions are intermediate versions between stable versions.
+
+Fixes made in supported versions (so **v7.0, saas-3, 4 and 5**) will be forward ported up to master periodically. No need to create a pull request for master if we merge a fix in 7.0.
 
 ![Submitting against the right version](https://raw.githubusercontent.com/odoo/odoo/master/doc/_static/pull-request-version.png)
 
-However your change **must** be submitted against `odoo/master` if
-
-* it modifies the database structure (e.g.: adding a new field)
-* it adds a new feature
-
-Why was my fix labelled as blocked?
-----------------------------------
-The label *blocked* is used when an action is required from the submitter. The typical reasons are:
-
-* the fix is incomplete/incorrect and a change is required
-* more information is required
-
-Pull requests with the blocked label will not be processed as long as the label remains. Once the correction done, we will review it and eventually remove the label.
+* **`odoo/master`** for:
+  * changes in the API (method signature or return format)
+  * changes requiring an update of the database (e.g. new fields) 
+  * new features
+However your change **must** be submitted against  if
+* **`odoo/7.0`** (or saas versions 3 to 5 if not applying to 7.0)
+  * correction of bugs neither changing the API nor database
 
 Why was my issue closed without merging?
 ----------------------------------------
@@ -55,7 +50,7 @@ A pull request is closed when it will not be merged into odoo. This will typical
 
 * is not relevant to odoo development (label *invalid*)
 * is not considered as a bug or we have no plan to change the current behavior (label *wontfix*)
-* is a duplicated of another opened issue (label *duplicate*)
+* is a duplicate of another opened issue (label *duplicate*)
 * the pull request should be resubmitted against another version
 
 What is this odoo-dev repository? Should I use it?
@@ -69,10 +64,9 @@ When forking odoo to submit a patch, always use the `github.com/odoo/odoo` repos
 Meaning of labels
 -----------------
 
-- **RDWIP**: Internal pull request work in progress (by odoo SA RD team)
-- **confirmed**: issue was validated by qualification need
-- **blocked**: a fix is needed in the pull request before merging
-- **need review**: second level of review required
+- **blocked**: a fix or information from the author of the request is required before merging
+- **confirmed**: issue was validated by qualification team
+- **need review**: a second level of review is required
 - **wishlist**: new feature, to discuss if will be integrated
-- **OE**: pull request created to solve an odoo enterprise ticked
-
+- **RDWIP**: Internal pull request, work in progress (by odoo SA RD team)
+- **OE**: pull request created to solve an odoo enterprise ticket

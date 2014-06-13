@@ -40,7 +40,7 @@ Fixes made in supported versions (currently **7.0** + the last **saas-x** branch
   * changes in the API (method signature or return format)
   * changes requiring an update of the database (e.g. new fields) 
   * new features
-* **`odoo/X.0`** (last stable version, currently 7.0) for:
+* **`odoo/X.0`** (last stable version, currently **7.0**) for:
   * correction of bugs that do not violate the stable guidelines (see [below](#what-does-stable-mean))
 
 

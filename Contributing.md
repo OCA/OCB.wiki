@@ -41,11 +41,11 @@ Fixes made in supported versions (currently **7.0** + the last **saas-x** branch
   * changes requiring an update of the database (e.g. new fields) 
   * new features
 * **`odoo/X.0`** (last stable version, currently 7.0) for:
-  * correction of bugs that do not violate the stable guidelines (see [below](#what-stable-means))
+  * correction of bugs that do not violate the stable guidelines (see [below](#what-does-stable-mean))
 
 
-What "Stable" means
--------------------
+What does "Stable" mean?
+------------------------
 Changes in stable series must respect these guidelines:
 * Keep changes to a minimum: stable patches must have a good value/risk ratio. If risk is too high or value too low, it must not be merged at all in stable (rather in the development series)
 * No "improvement" (technical or functional) should be done in stable, they typically have a very low value/risk ratio. Often, the functional coverage is voluntarily limited.

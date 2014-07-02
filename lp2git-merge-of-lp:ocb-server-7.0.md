@@ -2,8 +2,10 @@
 
 During the lifetime of lp:ocb-server/7.0, at one point someone accidentally pushed a heavily modified branch to this location, overwriting the history. The original code was restored, but not the original history. Therefore, it does not seem feasible to atomically commit ocb-specific changes to a git branch of Odoo. Instead, I'm simply taking a diff between OCB and OpenERP on Launchpad.
 
-    # Diff of lp:ocb-server/7.0, revno 53455345 against lp:openobject-server/7.0, revno 5308    
+    # Diff of lp:ocb-server/7.0, revno 5345 against lp:openobject-server/7.0, revno 5308    
     diff -u8 -x .bzr openobject-server ocb-server -r > server-diff  
+
+This was committed as 409000dc23d385ddae874b5eb04b2d37deeef4e7
 
 ## Diff output
 

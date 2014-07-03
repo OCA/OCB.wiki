@@ -16,6 +16,8 @@ The commits were replayed onto odoo/7.0, revision fbbc3a54e91e7768ecf33038154a2b
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8696  
 fixes https://launchpad.net/bugs/1113418  
 Patch failed, reverting  
+--> Already included in official branch:
+https://github.com/odoo/odoo/commit/964bb5a7caa44a71268ed438950ffe2dd4bf26db
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8713  
 fixes https://launchpad.net/bugs/1094285  

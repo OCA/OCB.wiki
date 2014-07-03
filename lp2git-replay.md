@@ -11,6 +11,8 @@ The commits were replayed onto odoo/7.0, revision fbbc3a54e91e7768ecf33038154a2b
 
 ## Revisions
 
+*********** These revisions are going to be checked and replayed by Pedro M. Baeza ***********
+
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8696  
 fixes https://launchpad.net/bugs/1113418  
 Patch failed, reverting  
@@ -57,6 +59,8 @@ Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9064
 fixes https://launchpad.net/bugs/1132963  
 https://github.com/OCA/OCB/commit/8be383b73bff0e22bf6e3cda4601fc1139361a0f  
   
+*********** End of revisions checked and replayed by Pedro M. Baeza ***********
+
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9121  
 fixes https://launchpad.net/bugs/1177348  
 Patch failed, reverting  

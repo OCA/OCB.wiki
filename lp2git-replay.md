@@ -33,7 +33,7 @@ https://github.com/odoo/odoo/commit/27eea7c0e284d5d818578da5257826bdaed390d5
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8762  
 Patch failed, reverting  
---> Already included in official branch with a slight improvement:
+--> Already included in official branch:
 https://github.com/odoo/odoo/commit/27eea7c0e284d5d818578da5257826bdaed390d5
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8784  

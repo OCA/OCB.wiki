@@ -28,11 +28,13 @@ https://github.com/odoo/odoo/commit/5cb1835e26a3868df3a0a71b3329bea17f455327
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8752  
 fixes https://launchpad.net/bugs/1101811  
 Patch failed, reverting  
---> Already included in official branch with a slight improvement:
+--> Already included in official branch with the improvement of the rev. 8762:
 https://github.com/odoo/odoo/commit/27eea7c0e284d5d818578da5257826bdaed390d5
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8762  
 Patch failed, reverting  
+--> Already included in official branch with a slight improvement:
+https://github.com/odoo/odoo/commit/27eea7c0e284d5d818578da5257826bdaed390d5
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8784  
 https://github.com/OCA/OCB/commit/54401a666ddf96a9d3798c291689ef6865b8d242  

@@ -48,6 +48,8 @@ https://github.com/OCA/OCB/pull/7
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8897  
 fixes https://launchpad.net/bugs/1155624  
 Patch failed, reverting  
+--> Already present on OCB:
+https://github.com/OCA/OCB/commit/5cb1835e26a3868df3a0a71b3329bea17f455327
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8898  
 fixes https://launchpad.net/bugs/1155581  

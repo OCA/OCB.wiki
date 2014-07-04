@@ -42,6 +42,8 @@ https://github.com/OCA/OCB/commit/54401a666ddf96a9d3798c291689ef6865b8d242
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8819  
 fixes https://launchpad.net/bugs/1135873  
 Patch failed, reverting  
+--> Replayed and made PR here:
+https://github.com/OCA/OCB/pull/7
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/8897  
 fixes https://launchpad.net/bugs/1155624  

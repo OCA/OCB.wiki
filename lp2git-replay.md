@@ -677,6 +677,8 @@ Patch failed, reverting
 Committing http://bazaar.launchpad.net/~ocb/ocb-web/7.0/revision/4156  
 fixes https://launchpad.net/bugs/1279885  
 Patch failed, reverting  
+--> Already included in OCB:
+https://github.com/OCA/OCB/commit/3594dc56da679a12c908bd6e6d81c7fceff52c44
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-web/7.0/revision/4170  
 fixes https://launchpad.net/bugs/1167429  

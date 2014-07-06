@@ -350,6 +350,8 @@ Patch failed, reverting
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9649  
 fixes https://launchpad.net/bugs/1104559  
 Patch failed, reverting  
+--> Already included in OCB:
+https://github.com/OCA/OCB/commit/452c77c09b9093885d61978733cca9e3e76793cc
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9666  
 --> Already included in OCB:

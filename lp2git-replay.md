@@ -589,6 +589,8 @@ Patch failed, reverting
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/10144  
 Patch failed, reverting  
+--> Alternate patch already included in OCB:
+https://github.com/OCA/OCB/commit/d77b000aff4f842b111eaea035b33350ac3e287d
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/10145  
 Patch failed, reverting  

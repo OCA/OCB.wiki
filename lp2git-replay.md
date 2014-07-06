@@ -651,6 +651,8 @@ Committing http://bazaar.launchpad.net/~ocb/ocb-web/7.0/revision/3874
 fixes https://launchpad.net/bugs/1157102  
 fixes https://launchpad.net/bugs/115710  
 Patch failed, reverting  
+--> Already included in OCB:
+https://github.com/OCA/OCB/commit/30073a2e8ff9fdda3e2f4d68bbbe2bd78b427170
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-web/7.0/revision/3914  
 fixes https://launchpad.net/bugs/1119289  

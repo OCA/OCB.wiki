@@ -313,6 +313,7 @@ Patch failed, reverting
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9617  
 fixes https://launchpad.net/bugs/1195904  
 Patch failed, reverting  
+--> Not applicable, because select2 JS library has been totally updated
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9623  
 --> Already included in OCB:

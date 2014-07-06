@@ -381,6 +381,14 @@ https://github.com/OCA/OCB/commit/8dd980222efd29ef1f6fae2534f057bb62a775cc
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9734  
 Patch failed, reverting  
+--> Already included in OCB:
+https://github.com/OCA/OCB/commit/b1b787545bfb3ab99754fbd8ad88ce2992bc8509
+ and 
+https://github.com/OCA/OCB/commit/b81c3897ee1573641a9201f5a5ab4b270c0aa1ac
+ and 
+https://github.com/OCA/OCB/commit/49fa5cab61cdabdccb8f6a94252a412cb0669a1a
+ and 
+https://github.com/OCA/OCB/commit/465d83e88049a71162280c246ed5769471b3c56f
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9815  
 --> Already included in OCB:

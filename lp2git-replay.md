@@ -673,6 +673,8 @@ https://github.com/OCA/OCB/commit/31c45a7ffc9da1d7fb65021a5eb9639da9755d77
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-web/7.0/revision/4128  
 Patch failed, reverting  
+--> It has been refactored on:
+https://github.com/OCA/OCB/commit/10d3dd4ec3aece711ed64bc4c3fbd76c39d81900
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-web/7.0/revision/4156  
 fixes https://launchpad.net/bugs/1279885  

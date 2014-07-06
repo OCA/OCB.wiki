@@ -519,6 +519,8 @@ https://github.com/OCA/OCB/commit/c2d280002e421e7c9bea876406a1383f3793fbcc
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/10037  
 fixes https://launchpad.net/bugs/1190592  
 Patch failed, reverting  
+--> Alternative patch already include in OCB:
+https://github.com/OCA/OCB/commit/d4356263f272cf25e6e7d29b2c4221522304af54
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/10038  
 fixes https://launchpad.net/bugs/1137541  

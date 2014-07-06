@@ -636,7 +636,9 @@ https://github.com/OCA/OCB/commit/a91b97b7f3e57bc638147385c4ccb57b3712a9d0
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/10213  
 Patch failed, reverting  
-  
+--> Already included in OCB:
+https://github.com/OCA/OCB/commit/ac0e22bd6c60a262dfacf565af67c8dedf581898
+
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/10214  
 https://github.com/OCA/OCB/commit/a161b70ee708db9e3d3f61a64155b9cb122b1ef3  
 It has been fixed on odoo here: https://github.com/odoo/odoo/commit/1ab962d33829fd07d0cef84e3dbe4d913333aadb

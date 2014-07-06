@@ -343,6 +343,11 @@ Patch failed, reverting
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9629  
 Patch failed, reverting  
+--> Already included in OCB:
+https://github.com/OCA/OCB/commit/dddc108b11d62ce6ff1d54401bdd20286f890ebe
+ and 
+https://github.com/OCA/OCB/commit/2c63a39497a6a24e3db177d685e5e9191c0a632e
+ and some other more in a scattered way, but full on final result
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9640  
 Patch failed, reverting  

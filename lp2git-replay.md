@@ -173,6 +173,7 @@ https://github.com/OCA/OCB/commit/3ec0353d9d8e59015348170062ba79ce93fff99a
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9296  
 fixes https://launchpad.net/bugs/1188593  
 Patch failed, reverting  
+--> Patch not replayed. PR pending.
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9312  
 fixes https://launchpad.net/bugs/1192195  

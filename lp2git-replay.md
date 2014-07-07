@@ -111,6 +111,7 @@ https://github.com/OCA/OCB/commit/0541276c51320e825eab2ca4e7c94bd1b64df604
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9210  
 fixes https://launchpad.net/bugs/1182111  
 Patch failed, reverting  
+--> Reverted revision afterwards, so no need to include it
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9211  
 fixes https://launchpad.net/bugs/1088412  

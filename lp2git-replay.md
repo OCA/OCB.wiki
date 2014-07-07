@@ -267,6 +267,8 @@ https://github.com/OCA/OCB/commit/dbc3b6862a489e0671ca5d16d916d583d7b45d52
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9476  
 fixes https://launchpad.net/bugs/1217146  
 Patch failed, reverting  
+--> Partially included in OCB (the rest is only a variable renaming):
+https://github.com/OCA/OCB/commit/1ae3118c54a30ae6f22f7901f227a3a87d11d26c
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9569  
 --> Already included in OCB:

@@ -181,6 +181,7 @@ Patch failed, reverting
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9341  
 fixes https://launchpad.net/bugs/1168398  
 Patch failed, reverting  
+--> Patch not replayed. PR pending.
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9363  
 fixes https://launchpad.net/bugs/1025703  

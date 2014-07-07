@@ -296,11 +296,12 @@ https://github.com/OCA/OCB/commit/207dcf820d74fcd2cf121b2e488b778f6b1e1f03
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9584  
 fixes https://launchpad.net/bugs/1238525  
 Patch failed, reverting  
+--> Not present in OCB. PR pending
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9598  
 fixes https://launchpad.net/bugs/1238508  
 Patch failed, reverting  
-Replayed in OCB at:
+--> Replayed in OCB at:
 https://github.com/OCA/OCB/pull/12
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9599  

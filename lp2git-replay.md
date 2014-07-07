@@ -193,6 +193,7 @@ https://github.com/OCA/OCB/commit/6267eb653c175a663fac7081232e7b4beb526b1b
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9367  
 Patch failed, reverting  
+--> Reversion of previous patch, so it's OK not to be included on clean branch
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9397  
 fixes https://launchpad.net/bugs/1084822  

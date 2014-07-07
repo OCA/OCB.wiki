@@ -252,6 +252,8 @@ https://github.com/OCA/OCB/commit/de1def600f4b1cd3c7ddbe44fe3da3f1207634c8
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9472  
 fixes https://launchpad.net/bugs/1156215  
 Patch failed, reverting  
+--> Alternative patch included in OCB:
+https://github.com/OCA/OCB/commit/e701169ac6887b4c76967b03c92eb3faafab501a
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9474  
 fixes https://launchpad.net/bugs/1206403  
@@ -272,6 +274,8 @@ https://github.com/OCA/OCB/commit/3cd5759c4fdc4c3c38400211f3b9453d7c923152
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9570  
 Patch failed, reverting  
+--> Alternative patch included in OCB:
+https://github.com/OCA/OCB/commit/e701169ac6887b4c76967b03c92eb3faafab501a
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9578  
 fixes https://launchpad.net/bugs/1208456  

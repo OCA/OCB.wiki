@@ -300,6 +300,8 @@ Patch failed, reverting
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9598  
 fixes https://launchpad.net/bugs/1238508  
 Patch failed, reverting  
+Replayed in OCB at:
+https://github.com/OCA/OCB/pull/12
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9599  
 fixes https://launchpad.net/bugs/1220732  

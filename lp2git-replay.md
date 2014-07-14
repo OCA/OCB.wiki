@@ -384,7 +384,8 @@ Patch failed, reverting
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9628  
 fixes https://launchpad.net/bugs/1220716  
-Patch failed, reverting  
+Patch failed, reverting
+--> https://github.com/OCA/OCB/pull/17
   
 Committing http://bazaar.launchpad.net/~ocb/ocb-addons/7.0/revision/9629  
 Patch failed, reverting  

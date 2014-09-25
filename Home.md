@@ -1,3 +1,3 @@
 Welcome to the OCB technical wiki
 
-* [[Conflict resolutions OCB]]
+* [[Conflict resolutions OCB synchronization]]

@@ -4,6 +4,8 @@ Note that non-trivial conflict resolutions will be offered as a pull request and
 
 [[8.0-2015-06-17]]
 
+[[8.0-2015-06-17]]
+
 [[7.0-2015-06-02]]
 
 [[7.0-2015-04-07]]

@@ -2,6 +2,8 @@ This page contains links to extra pages describing how conflicts resulting from 
 
 Note that non-trivial conflict resolutions will be offered as a pull request and linked here, too.
 
+[[8.0-2016-04-28]]
+
 [[8.0 2016 04 05]]
 
 [[9.0 2016-01-16]]

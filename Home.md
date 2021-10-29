@@ -1,4 +1,4 @@
 Welcome to the OCB technical wiki
 
-* [[OCB Purpose]]
+* [[OCB%C2%A0Purpose]]
 * [[Conflict resolutions OCB synchronization]]

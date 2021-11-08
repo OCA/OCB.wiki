@@ -2,7 +2,7 @@ This page contains links to extra pages describing how conflicts resulting from 
 
 Note that non-trivial conflict resolutions will be offered as a pull request and linked here, too.
 
-**Until all links are fixed, add "OLD " before each URL**
+**Until all links are fixed, add "OLD-" before each URL**
 
 [[8.0-2016-06-19]]
 

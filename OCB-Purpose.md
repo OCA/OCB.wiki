@@ -9,6 +9,8 @@ These two threads explains OCB benefit a bit, but are they still accurate ?
 
 OCB has no new features only a share branch to get bugfix faster applied and they only accept changes if you submit your fix against the official version to prevent to be a fork in the end. Some new features can be back port as a module for the previous version. 
 
+OCB accept fixes and backports for a long time.
+
 ## FAQ
 - Can I fix bugs directly in OCB ?
 

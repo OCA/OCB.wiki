@@ -7,8 +7,13 @@ These two threads explains OCB benefit a bit, but are they still accurate ?
 - https://www.odoo.com/forum/help-1/question/odoo-v8-vs-saas-6-vs-ocb-v8-what-s-the-difference-58606 for the time Odoo wasn't very stable
 - https://odoo-community.org/groups/contributors-15/contributors-45694 "The future of OCB" on OCA list in 2016
 
+OCB has no new features only a share branch to get bugfix faster applied and they only accept changes if you submit your fix against the official version to prevent to be a fork in the end. Some new features can be back port as a module for the previous version. 
+
 ## FAQ
 - Can I fix bugs directly in OCB ?
+
+All updates must be submitted to the official odoo branch for adoption in the official odoo release before they can be considered for the OCB version. Like odoo v8 only bug fixes are accepted and migration to the next LTS version is possible through either odoo or the community migration scripts.
+
 - Does it contains backports ?
 - Does it contains fixes that are not on same Odoo version, but on higher versions ?
 - Does it maintains versions that are no more maintained by Odoo ?

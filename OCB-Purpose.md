@@ -1,22 +1,34 @@
 # Odoo Community Backports (OCB) Purpose
 
-Odoo's policy can be seen as to keep current Odoo version "as is", fixes goes is next version. The OCA backport some of them in OCB repository. 
+Odoo's policy can be seen as to keep current Odoo version "as is", fixes mostly goes is next version. The OCA backport some of them in OCB repository. 
 
-Odoo's maintain its versions 4 years only, encouraging users to jump in new versions every year. OCB's versions receive patches and fixes as long as someone can dedicate work on it. Have a look on commits history for each version to see if it is maintained.
+Odoo's maintain its versions 4 years only, encouraging users to jump in new versions every year. OCB accept fixes and backports for a long time. OCB's versions receive patches and fixes as long as someone can dedicate work on it. Have a look on commits history for each version to see if it is maintained.
 
-These two threads explains OCB benefit a bit, but are they still accurate ?
+
+
+## References:
 
 - https://www.odoo.com/forum/help-1/question/odoo-v8-vs-saas-6-vs-ocb-v8-what-s-the-difference-58606 for the time Odoo wasn't very stable
-- https://odoo-community.org/groups/contributors-15/contributors-45694 "The future of OCB" on OCA list in 2016
+- https://odoo-community.org/groups/contributors-15/contributors-45694 "The future of OCB" on OCA list in 2016. See these emails:
+  1. https://odoo-community.org/groups/contributors-15/contributors-45694
+  1. https://odoo-community.org/groups/contributors-15/contributors-45695
+  1. https://odoo-community.org/groups/contributors-15/contributors-45710
+  1. https://odoo-community.org/groups/contributors-15/contributors-45949
+  1. https://odoo-community.org/groups/contributors-15/contributors-46014
+  1. https://odoo-community.org/groups/contributors-15/contributors-46104
+  1. https://odoo-community.org/groups/contributors-15/contributors-46153
+  1. https://odoo-community.org/groups/contributors-15/contributors-46946
+  1. currently no backport of changes that could affects the migration procedure https://odoo-community.org/groups/contributors-15/contributors-46957
+  1. https://odoo-community.org/groups/contributors-15/contributors-46959
 
-OCB has no new features only a share branch to get bugfix faster applied and they only accept changes if you submit your fix against the official version to prevent to be a fork in the end. Some new features can be back port as a module for the previous version. 
 
-OCB accept fixes and backports for a long time.
 
-## FAQ
+
+# FAQ
 - Can I fix bugs directly in OCB ?
 
-All updates must be submitted to the official odoo branch for adoption in the official odoo release before they can be considered for the OCB version. Like odoo v8 only bug fixes are accepted and migration to the next LTS version is possible through either odoo or the community migration scripts.
+OCB only accept changes if you submit your fix against the official version to prevent to be a fork in the end.
+All updates must be submitted to the official odoo branch for adoption in the official odoo release before they can be considered for the OCB version.
 
 - Do I need the Odoo CLA signed to submit a patch to OCB branches ?
 

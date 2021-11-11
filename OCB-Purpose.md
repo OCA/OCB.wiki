@@ -1,7 +1,8 @@
 # Odoo Community Backports (OCB) Purpose
 
 Odoo's policy can be seen as to keep current Odoo version "as is", fixes goes is next version. The OCA backport some of them in OCB repository. 
-Odoo's maintain its versions 4 years only, encouraging users to jump in new versions every year. OCB versions receive patches and fixes as long as someone can dedicated work on it.
+
+Odoo's maintain its versions 4 years only, encouraging users to jump in new versions every year. OCB's versions receive patches and fixes as long as someone can dedicate work on it. Have a look on commits history for each version to see if it is maintained.
 
 These two threads explains OCB benefit a bit, but are they still accurate ?
 

@@ -16,6 +16,10 @@ OCB accept fixes and backports for a long time.
 
 All updates must be submitted to the official odoo branch for adoption in the official odoo release before they can be considered for the OCB version. Like odoo v8 only bug fixes are accepted and migration to the next LTS version is possible through either odoo or the community migration scripts.
 
+- Do I need the Odoo CLA signed to submit a patch to OCB branches ?
+
+No. But as you need to submit your patch upstream, Odoo SA will probably ask you to sign it. The OCA encourages you to carefully read this document, as it allows Odoo s.a. to relicense your contribution. Some important contributors from the OCA have signed that document because this eases the work of the core maintainers and the OCB maintainers.
+
 - Does it contains backports ?
 - Does it contains fixes that are not on same Odoo version, but on higher versions ?
 - Does it maintains versions that are no more maintained by Odoo ?

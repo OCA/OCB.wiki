@@ -1,4 +1,3 @@
-# FAQ
 - Can I fix bugs directly in OCB ?
 
 OCB only accept changes if you submit your fix against the official version to prevent to be a fork in the end.

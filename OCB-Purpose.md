@@ -8,7 +8,7 @@ Odoo's maintain its versions 4 years only, encouraging users to jump in new vers
 
 - https://www.odoo.com/forum/help-1/question/odoo-v8-vs-saas-6-vs-ocb-v8-what-s-the-difference-58606 for the time Odoo wasn't very stable
 - https://odoo-community.org/groups/contributors-15/contributors-45694 "The future of OCB" on OCA list in 2016. See these emails:
-  1. https://odoo-community.org/groups/contributors-15/contributors-45694
+  1. at the beginning… https://odoo-community.org/groups/contributors-15/contributors-45694
   1. https://odoo-community.org/groups/contributors-15/contributors-45695
   1. https://odoo-community.org/groups/contributors-15/contributors-45710
   1. https://odoo-community.org/groups/contributors-15/contributors-45949

@@ -2,7 +2,8 @@ Odoo's policy can be seen as to keep current Odoo version "as is", fixes mostly 
 
 Odoo's maintain its versions 4 years only, encouraging users to jump in new versions every year. OCB accept fixes and backports for a long time. OCB's versions receive patches and fixes as long as someone can dedicate work on it. Have a look on commits history for each version to see if it is maintained.
 
-
+## Draft
+Proposed PR must not create incompatibilities with Odoo (defined as: does a change allow the creation of community modules that are compatible with OCB but not with Odoo or the other way around).
 
 ## References:
 

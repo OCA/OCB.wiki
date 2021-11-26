@@ -10,6 +10,7 @@ No. But as you need to submit your patch upstream, Odoo SA will probably ask you
 - Does it contains backports ?
 - Does it contains fixes that are not on same Odoo version, but on higher versions ?
 - Does it maintains versions that are no more maintained by Odoo ?
+- Does OCA's runbot use OCB ?
 - Why is it sometimes behind Odoo ? does it concern minor updates ?
 - Why should we use OCB instead of Odoo nightly ?
 - How to use OCB ?

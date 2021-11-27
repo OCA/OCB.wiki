@@ -14,4 +14,5 @@ No. But as you need to submit your patch upstream, Odoo SA will probably ask you
 - Why is it sometimes behind Odoo ? does it concern minor updates ?
 - Why should we use OCB instead of Odoo nightly ?
 - How to use OCB ?
+
 See Odoo documentation about installing from source. Use git clone and update frequently.

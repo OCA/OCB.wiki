@@ -13,6 +13,9 @@ No. But as you need to submit your patch upstream, Odoo SA will probably ask you
 - Does OCA's runbot use OCB ?
 - Why is it sometimes behind Odoo ? does it concern minor updates ?
 - Why should we use OCB instead of Odoo nightly ?
+
+Because it contains more bug fixes than Odoo nightly. And also because it is maintained for a longer time.
+
 - How to use OCB ?
 
 See Odoo documentation about installing from source. Use git clone and update frequently.

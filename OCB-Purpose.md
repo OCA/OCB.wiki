@@ -8,7 +8,7 @@ Proposed PR must not create incompatibilities with Odoo (defined as: does a chan
 ## References:
 
 - 2016 [The future of OCB](https://odoo-community.org/groups/contributors-15/contributors-45694) on OCA mailing list. See these emails:
-  1. at the beginning… https://odoo-community.org/groups/contributors-15/contributors-45694
+  1. https://odoo-community.org/groups/contributors-15/contributors-45694
   1. https://odoo-community.org/groups/contributors-15/contributors-45695
   1. https://odoo-community.org/groups/contributors-15/contributors-45710
   1. https://odoo-community.org/groups/contributors-15/contributors-45949
@@ -16,7 +16,7 @@ Proposed PR must not create incompatibilities with Odoo (defined as: does a chan
   1. https://odoo-community.org/groups/contributors-15/contributors-46104
   1. https://odoo-community.org/groups/contributors-15/contributors-46153
   1. https://odoo-community.org/groups/contributors-15/contributors-46946
-  1. currently no backport of changes that could affects the migration procedure https://odoo-community.org/groups/contributors-15/contributors-46957
+  1. [currently, OCB doesn't accept backport of changes that could affects the migration procedure](https://odoo-community.org/groups/contributors-15/contributors-46957]
   1. https://odoo-community.org/groups/contributors-15/contributors-46959
 - 2014 [Odoo v8 vs. saas-6 vs. OCB v8: What's the difference?](https://www.odoo.com/forum/help-1/question/odoo-v8-vs-saas-6-vs-ocb-v8-what-s-the-difference-58606) on Odoo forum, for the time Odoo wasn't very stable
 

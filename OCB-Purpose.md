@@ -2,13 +2,12 @@ Odoo's policy can be seen as to keep current Odoo version "as is", fixes mostly 
 
 Odoo's maintain its versions 4 years only, encouraging users to jump in new versions every year. OCB accept fixes and backports for a long time. OCB's versions receive patches and fixes as long as someone can dedicate work on it. Have a look on commits history for each version to see if it is maintained.
 
-## Draft
+## Adding something
 Proposed PR must not create incompatibilities with Odoo (defined as: does a change allow the creation of community modules that are compatible with OCB but not with Odoo or the other way around).
 
 ## References:
 
-- https://www.odoo.com/forum/help-1/question/odoo-v8-vs-saas-6-vs-ocb-v8-what-s-the-difference-58606 for the time Odoo wasn't very stable
-- https://odoo-community.org/groups/contributors-15/contributors-45694 "The future of OCB" on OCA list in 2016. See these emails:
+- [The future of OCB](https://odoo-community.org/groups/contributors-15/contributors-45694) on OCA list in 2016. See these emails:
   1. at the beginning… https://odoo-community.org/groups/contributors-15/contributors-45694
   1. https://odoo-community.org/groups/contributors-15/contributors-45695
   1. https://odoo-community.org/groups/contributors-15/contributors-45710
@@ -19,4 +18,5 @@ Proposed PR must not create incompatibilities with Odoo (defined as: does a chan
   1. https://odoo-community.org/groups/contributors-15/contributors-46946
   1. currently no backport of changes that could affects the migration procedure https://odoo-community.org/groups/contributors-15/contributors-46957
   1. https://odoo-community.org/groups/contributors-15/contributors-46959
+- https://www.odoo.com/forum/help-1/question/odoo-v8-vs-saas-6-vs-ocb-v8-what-s-the-difference-58606 for the time Odoo wasn't very stable
 

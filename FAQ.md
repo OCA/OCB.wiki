@@ -34,3 +34,5 @@ All updates must be submitted to the official odoo branch for adoption in the of
 No. But as you need to submit your patch upstream, Odoo SA will probably ask you to sign it. The OCA encourages you to carefully read this document, as it allows Odoo s.a. to relicense your contribution. Some important contributors from the OCA have signed that document because this eases the work of the core maintainers and the OCB maintainers.
 
 ## Does OCA's runbot use OCB ?
+
+The old runbot is using OCB to run, but runboat is not running on Odoo at all. 

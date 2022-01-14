@@ -21,7 +21,12 @@ OCB is synchronized daily with Odoo. At worst there can be 24h of delay.
 
 ## How to use OCB ?
 
-You should install OCB from source with git clone and update frequently. 
+You should install OCB from source with `git clone` and update frequently.
+
+- You don't need to clone the whole Git tree, only the branch for your Odoo version:
+  `git clone --single-branch --branch [your Odoo version] [url]`
+- Add a cron job to regularly update your OCB repository (typically with `git pull [options]`)
+
 See [Odoo documentation](https://www.odoo.com/page/docs) about installing from source.
 
 ## Can I fix bugs directly in OCB ?

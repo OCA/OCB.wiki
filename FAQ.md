@@ -43,6 +43,6 @@ No. But as you need to submit your patch upstream, Odoo SA will probably ask you
 
 Generally speaking developers doesn't need to sign a legal agreement. However, all the committers must have signed the [OCA's CLA](https://odoo-community.org/page/cla)
 
-## Does OCA's Runbot use OCB ?
+## Does OCA's Runboat (or Runbot) use OCB ?
 
 The old Runbot was using OCB to run. But our new tool, [*Runboat*](https://github.com/sbidoul/runboat), use Odoo (via the [oca/oca-ci image](https://github.com/orgs/OCA/packages?repo_name=oca-ci)). We could change it to use OCB (it is configurable) -- although we prefer to use vanilla Odoo by default to make sure OCA addons do not depend on OCB specific changes.

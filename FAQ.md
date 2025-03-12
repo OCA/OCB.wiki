@@ -30,6 +30,10 @@ You should install OCB from source with `git clone` and update frequently.
 
 See [Odoo documentation](https://www.odoo.com/page/docs) about installing from source.
 
+## How to add a systemd or init file ?
+
+You will find templates for init and service files in the `odoo/debian` directory. Do not forget to update the paths.
+
 ## Can I fix bugs directly in OCB ?
 
 OCB only accept changes if you submit your fix against the official version to prevent it from being a fork in the end.
